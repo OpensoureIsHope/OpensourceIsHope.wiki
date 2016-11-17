@@ -1,1 +1,2 @@
-![](http://tinypic.com/r/e0r6mu/9)Welcome to the Sopt_19th_2 wiki!
+![]([IMG]http://i64.tinypic.com/e0r6mu.jpg[/IMG])
+Welcome to the Sopt_19th_2 wiki!
