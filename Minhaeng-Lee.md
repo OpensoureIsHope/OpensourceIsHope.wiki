@@ -135,6 +135,7 @@ java
 
 ## **#알림창이 뜨고 확인을 누르면 putExtra 한 것을 받아서 다시 넘기기**
 ![](http://kinimage.naver.net/20161121_87/147965773099571Jwr_PNG/1479657730799.PNG)
+[알림창 만들기 블로그 링크](http://rosaria1113.tistory.com/145)
 
 ## **#넘겨온 extras들을 string변수에 대입 후 setText**
 ![](http://kinimage.naver.net/20161121_173/1479658072008vVGW1_PNG/1479658071909.PNG) 
