@@ -13,8 +13,11 @@ goGithubBtn.setOnClickListener(new View.OnClickListener()
         });
     }
 **xml activity_login:**
+
+
+
 Button
-            android:id="@+id/goGitub"
+android:id="@+id/goGitub"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="50dp"
