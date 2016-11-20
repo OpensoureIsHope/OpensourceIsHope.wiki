@@ -159,3 +159,8 @@ java
 3. protected void onCreate~~
 4. setContentView(R.layout.레이아웃가져올xml이름)
 5. ~~
+
+# **11/21**
+
+## 노트북에 새로 클론, 브랜치 가져옴
+![](http://kinimage.naver.net/20161121_255/1479660690181UOtoN_PNG/1479660690105.PNG)
