@@ -3,6 +3,13 @@
 
 ![folder](http://i64.tinypic.com/e0r6mu.jpg)
 
-
-![](https://scontent-icn1-1.xx.fbcdn.net/v/t1.0-9/15107402_1288985427842577_3705651284828413412_n.jpg?oh=0429a930b67e6e6f3e56ae0ed1b2a4cf&oe=58D02BFC)
+ goGithubBtn.setOnClickListener(new View.OnClickListener()
+        {
+            public void onClick(View view) {
+                Intent myIntent = new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/OpensoureIsHope/OpensourceIsHope"));
+                startActivity(myIntent);
+        }
+        });
+    }
+![](https://www.facebook.com/photo.php?fbid=1288988317842288&set=a.1288985421175911.1073741831.100001933968581&type=3)
 
