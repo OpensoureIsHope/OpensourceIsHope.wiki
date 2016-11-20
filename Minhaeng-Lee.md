@@ -133,7 +133,7 @@ java
 
 ![](http://kinimage.naver.net/20161121_103/1479655215464GcKla_PNG/1479655215308.PNG)
 
-## **#putExtra 한 것을 받아서 다시 넘기기**
+## **#알림창이 뜨고 확인을 누르면 putExtra 한 것을 받아서 다시 넘기기**
 ![](http://kinimage.naver.net/20161121_87/147965773099571Jwr_PNG/1479657730799.PNG)
 
 ## **#넘겨온 extras들을 string변수에 대입 후 setText**
