@@ -1,6 +1,4 @@
 
-![![git bash]()
-
 ![folder](http://i64.tinypic.com/e0r6mu.jpg)
 
 ![](https://scontent-icn1-1.xx.fbcdn.net/v/t1.0-9/15094286_1288988317842288_6318956676383430186_n.jpg?oh=25a69d3b0016b0a2c1345129b881996c&oe=58C561E6)
