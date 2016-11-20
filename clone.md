@@ -1,1 +1,0 @@
-http://i63.tinypic.com/16iz2x1.jpg
