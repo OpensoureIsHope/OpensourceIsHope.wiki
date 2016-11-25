@@ -184,3 +184,11 @@ java
 memo
 -리스트뷰 사용
 -메뉴페스트에 넣어준다.
+# **11/26**
+
+## **list view**
+
+[리스트뷰 예제 블로그 링크](http://blog.naver.com/dynw007/30186702283)
+
+
+![](http://blogfiles.naver.net/MjAxNjExMjZfMTE0/MDAxNDgwMTAxNzk1Njg3.nmfqc5R3OA1naVOz3l2QN1JGHKRCKIn9qM6Skgde1NAg.ukd-DzqeBg4KEdd-BkFoi1ejdYlfT0uVtWWHieoK0JEg.PNG.littlecold2/2016-11-26%2004;20;38.png)
