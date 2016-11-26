@@ -212,3 +212,7 @@ memo
 [블로그 링크](http://jhongkk.tistory.com/21)
 
 ![](http://blogfiles.naver.net/MjAxNjExMjdfMTQw/MDAxNDgwMTg0MjQyNjg1.wIAQ8_CK0Ak-iKZqCmIHcOPVfYsFC6kp_L4khFmhiUog.0OGvf1VaKoYFxOaB3eYclypD_vYF9B-mXBDe6E4hteEg.PNG.littlecold2/2016-11-27%2003;15;24.png)
+
+![](http://blogfiles.naver.net/MjAxNjExMjdfNDIg/MDAxNDgwMTg1NzQwODE3.TJgYUNyXJnEzv_E2fN80XcmYv9XJjnhX0eAhlK11K3sg.nUmV4IQ3vwR5ngwK-CWvuPgNQ-kqfv-DxD-unzGjbssg.PNG.littlecold2/2016-11-27%2003;42;09.png)
+
+아이콘, 이름변경 해봄
