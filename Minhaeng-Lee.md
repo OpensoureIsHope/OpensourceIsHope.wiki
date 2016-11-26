@@ -207,3 +207,8 @@ memo
 
 ![](http://blogfiles.naver.net/MjAxNjExMjdfMTUx/MDAxNDgwMTgxNzI1MTA2.MOtCvIRoH_8VNlcCH1CQNSUNSa7rz75OV_EUQfivk9Mg.qXNbM2Uzrty-owFLDJl2Vi2q1WOGIAm_lmJw77_JrMAg.PNG.littlecold2/2016-11-27%2002;34;35.png)
 
+## ** 앱이름, 앱아이콘 변경 **
+
+[블로그 링크](http://jhongkk.tistory.com/21)
+
+![](http://blogfiles.naver.net/MjAxNjExMjdfMTQw/MDAxNDgwMTg0MjQyNjg1.wIAQ8_CK0Ak-iKZqCmIHcOPVfYsFC6kp_L4khFmhiUog.0OGvf1VaKoYFxOaB3eYclypD_vYF9B-mXBDe6E4hteEg.PNG.littlecold2/2016-11-27%2003;15;24.png)
