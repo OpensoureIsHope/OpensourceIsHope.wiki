@@ -198,3 +198,12 @@ memo
 [마진 패딩 차이 블로그 링크](http://blog.naver.com/wmi1258/30112552613)
 
 ![](http://blogfiles.naver.net/MjAxNjExMjZfMjAy/MDAxNDgwMTU0NTY3NzQ2.U0yKMfD1Npomv7yM3bMoVJEhpxG2qRI3r-vYVrnfiWog.p7dfNy6I8erjIy4MWoGBbsYMh1uTZpG2tRx8mcxw40cg.PNG.littlecold2/2016-11-26%2019;02;15.png)
+
+
+# **11/27**
+## **리스트뷰 사이 간격**
+
+[리스트뷰 사이 간격 링크](http://blog.naver.com/dlgusdk419/220333473389)
+
+![](http://blogfiles.naver.net/MjAxNjExMjdfMTUx/MDAxNDgwMTgxNzI1MTA2.MOtCvIRoH_8VNlcCH1CQNSUNSa7rz75OV_EUQfivk9Mg.qXNbM2Uzrty-owFLDJl2Vi2q1WOGIAm_lmJw77_JrMAg.PNG.littlecold2/2016-11-27%2002;34;35.png)
+
