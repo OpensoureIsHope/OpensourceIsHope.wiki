@@ -192,3 +192,9 @@ memo
 
 
 ![](http://blogfiles.naver.net/MjAxNjExMjZfMTE0/MDAxNDgwMTAxNzk1Njg3.nmfqc5R3OA1naVOz3l2QN1JGHKRCKIn9qM6Skgde1NAg.ukd-DzqeBg4KEdd-BkFoi1ejdYlfT0uVtWWHieoK0JEg.PNG.littlecold2/2016-11-26%2004;20;38.png)
+
+## **마진, 패딩 차이**
+
+[마진 패딩 차이 블로그 링크](http://blog.naver.com/wmi1258/30112552613)
+
+![](http://blogfiles.naver.net/MjAxNjExMjZfMjAy/MDAxNDgwMTU0NTY3NzQ2.U0yKMfD1Npomv7yM3bMoVJEhpxG2qRI3r-vYVrnfiWog.p7dfNy6I8erjIy4MWoGBbsYMh1uTZpG2tRx8mcxw40cg.PNG.littlecold2/2016-11-26%2019;02;15.png)
