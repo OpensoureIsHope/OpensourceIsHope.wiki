@@ -235,11 +235,6 @@ public class DbOpenHelper {
 
 **3. 데이터베이스에 있는 필드를 가져다 쓸 수 있는 itemdata 생성**
 
-package com.semi.sopt_19th_2.Database;
-
-/**
- * Created by hyejin on 2016-11-27.
- */
 public class ItemData {
 
     public int ID;
